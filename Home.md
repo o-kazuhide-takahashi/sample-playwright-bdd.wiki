@@ -1,7 +1,3 @@
-# sample-playwright-bdd 
-
----
-
 ### タスクコマンド一覧 (task command list)
 
 ```shell
